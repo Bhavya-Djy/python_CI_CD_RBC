@@ -1,7 +1,7 @@
 name: Python CI
 on:
   push:
-    branches: [main, develop, dev-bhavya]
+    branches: [main, dev-bhavya]
   pull_request:
     branches: [main, develop]
 jobs:
